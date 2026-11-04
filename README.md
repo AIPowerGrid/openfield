@@ -497,7 +497,7 @@ Each layer has a source offset, timeline start, length, gain/mute and fades.
 Music can loop; voiceover cannot. Non-looping sources must cover their selected
 duration. Timeline positions, lengths and fades use 24-fps frames. Individual
 audio players audition source sections; Export short creates the final mix.
-Changing a saved edit does not silently replace an older export or its sound.
+Changing a saved edit does not replace an older export or its sound.
 
 Captions have editable text and in/out times, Clean/Bold styles and Lower/Center
 positions. The lower position leaves space for mobile player/social controls.
